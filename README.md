@@ -62,12 +62,6 @@ PyTorch comparison of LeNet-5, MLP and CNN on MNIST, evaluated on accuracy, prec
 
 ---
 
-## 📈 Stats
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Navdeep-04&layout=compact&theme=radical)
-
----
-
 ## 📫 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/navdeep-s1)
