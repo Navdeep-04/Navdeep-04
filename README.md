@@ -22,14 +22,14 @@ I practice DSA regularly on LeetCode.
 
 ## 🛠️ Projects
 
-### 🔹 [LearnMate - AI Learning Platform](ADD_REPO_LINK)
+### 🔹 [LearnMate - AI Learning Platform](https://github.com/Navdeep-04/Learn_Mate)
 MERN stack app that simplifies study material and supports exam prep.
 - AI summaries, document chat, flashcards, interactive quizzes and progress tracking.
 - Google Gemini with automatic Grok fallback, cutting AI response time by 50%.
 - PDF uploads up to 10 MB, JWT authentication.
 - **Stack:** MongoDB, Express, React, Node.js
 
-### 🔹 [Donation and Charity Management Portal](ADD_REPO_LINK)
+### 🔹 [Donation and Charity Management Portal](https://github.com/Navdeep-04/Donation_and_Charity_Management_Portal/tree/main/Charity)
 Web platform connecting donors with charitable organizations.
 - Manages charity requests, resource assignment, and donor and request records.
 - Built-in chatbot that guides donors through the site.
