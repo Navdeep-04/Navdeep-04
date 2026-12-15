@@ -5,6 +5,12 @@ I work on backend systems (Redis caching, API security, data migration) and buil
 I practice DSA regularly on LeetCode.
 
 ---
+## 📈 GitHub Stats
+
+![Profile details](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/github_dark/0-profile-details.svg)
+![Top languages](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/github_dark/2-most-commit-language.svg)
+
+---
 
 ## 💼 Experience
 
@@ -55,10 +61,7 @@ PyTorch comparison of LeNet-5, MLP and CNN on MNIST, evaluated on accuracy, prec
 
 ---
 
-## 📈 GitHub Stats
 
-![Profile details](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/github_dark/0-profile-details.svg)
-![Top languages](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/github_dark/2-most-commit-language.svg)
 
 
 --- 
