@@ -8,9 +8,8 @@ I practice DSA regularly on LeetCode.
 ## 📈 GitHub Stats
 
 
-[![](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/bear/0-profile-details.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/bear/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/bear/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-[![](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/bear/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards) [![](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/bear/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
+![Profile details](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/github_dark/0-profile-details.svg)
+![Top languages](https://raw.githubusercontent.com/Navdeep-04/Navdeep-04/main/profile-summary-card-output/github_dark/2-most-commit-language.svg)
 
 ---
 
